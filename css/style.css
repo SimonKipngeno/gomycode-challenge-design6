@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  border: 0;
+  margin: 0;
+  border: 0;
+}
+/* wrapper style */
+.wrapper {
+  background-color: azure;
+  max-width: 1400px;
+  margin-inline: auto;
+  margin-top: 50px;
+  min-height: 900px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  /* position: relative; */
+}
+/* hero styling */
+.hero {
+  padding: 20px;
+  /* width: 50%; */
+  flex: 1;
+}
+
+.font-circle {
+  margin-block: 30px;
+  padding: 20px;
+}
+/* hero content */
+.hero-content h1 {
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.2;
+  color: #000;
+  padding: 4px;
+  font-size: 40px;
+  font-weight: 800;
+}
+.hero-content p {
+  font-size: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.2;
+  color: #000;
+  margin-block: 15px;
+}
+/* button */
+.btn {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  margin-block: 10px;
+}
+.btn1 {
+  background-color: #000;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 12px;
+  border: solid 2px black;
+  border-radius: 10px;
+}
+.btn2 {
+  background-color: #fff;
+  color: #000;
+  padding: 10px 20px;
+  font-size: 10px;
+  border: solid 2px black;
+  border-radius: 10px;
+  margin-block: 10px;
+}
+/* bottom flex styling */
+.bottom-content {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  border: #000 solid 2px;
+  border-radius: 20px;
+  margin-top: 60px;
+}
+.icon {
+  padding: 10px;
+  font-family: sans-serif;
+  font-size: 16px;
+}
+.img-container img {
+  object-fit: cover;
+}
+.img-container {
+  position: relative;
+  /* width: 50%; */
+  flex: 1;
+}
+.star1 {
+  position: absolute;
+  top: 60px;
+  z-index: 2;
+}
+.stroke1 {
+  position: absolute;
+  top: 90px;
+  left: 67px;
+}
+.stroke2 {
+  position: absolute;
+  bottom: 10px;
+  left: 310px;
+}
+.unsplash {
+  position: absolute;
+  top: 150px;
+  left: 113px;
+  z-index: 2;
+}
+.bottom-star {
+  position: absolute;
+  bottom: 100px;
+  right: 80px;
+  z-index: 4;
+}
+.top-star {
+  position: absolute;
+  top: 220px;
+  left: 160px;
+  z-index: 4;
+}
+.p-top {
+  position: absolute;
+  top: 200px;
+  right: 0;
+  z-index: 5;
+  background-color: #685fd4;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: #fff;
+}
+.p-bottom {
+  position: absolute;
+  bottom: 110px;
+  left: 60px;
+  z-index: 5;
+  background-color: #685fd4;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 20px;
+}
+
+/* responsive design */
+@media (max-width: 300px) {
+  .wrapper {
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    zoom: 0.7;
+  }
+  img{
+    object-fit: cover;
+  }
+}
